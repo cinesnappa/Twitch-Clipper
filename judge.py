@@ -27,7 +27,7 @@ def _key():
     return os.environ.get("GEMINI_API_KEY", "").strip()
 
 
-def _post(model, body, timeout=90):
+def _post(model, body, timeout=60):
     return requests.post(
         f"{API}/models/{model}:generateContent",
         headers={"x-goog-api-key": _key(), "Content-Type": "application/json"},
@@ -75,11 +75,16 @@ def pick_text_models(preferred):
     avail = list_models()
     if not avail:
         return list(preferred)
-    out = [m for m in preferred if m in avail]
-    bad = ("tts", "image", "audio", "live", "embedding", "vision", "robotics", "computer-use")
-    extra = [m for m in avail if "flash" in m and not any(b in m for b in bad) and m not in out]
-    extra.sort(key=lambda m: ("lite" in m, "preview" in m or "exp" in m, m), reverse=False)
-    return out + extra[:3]
+    bad = ("tts", "image", "audio", "live", "embedding", "vision", "robotics", "computer-use", "lite")
+
+    def ver(m):
+        v = re.search(r"gemini-(\d+(?:\.\d+)?)", m)
+        return float(v.group(1)) if v else 0.0
+
+    found = [m for m in avail if "flash" in m and not any(b in m for b in bad)]
+    found.sort(key=lambda m: (-ver(m), "preview" in m or "exp" in m, len(m)))
+    out = found[:3] + [m for m in preferred if m in avail and m not in found[:3]]
+    return out or list(preferred)
 
 
 def pick_tts_models(preferred):
@@ -114,7 +119,7 @@ Return ONLY JSON with these keys:
  "tiktok_caption": "1 short punchy sentence in TikTok style, may use 1 emoji, no hashtags",
  "tiktok_hashtags": ["#..."]  (4 or 5),
  "charge": "the funny mock-legal charge, max 7 words, e.g. 'First-degree rage quit in a public lobby'",
- "ruling": "the judge's ruling, 1-2 deadpan funny sentences, max 28 words, explaining the verdict; do not say the score",
+ "ruling": "the judge's ruling, 1 or 2 short deadpan funny sentences, max 20 words, explaining the verdict; do not say the score",
  "verdict": "GUILTY" or "NOT GUILTY" or "CASE DISMISSED",
  "score": integer 1-10 (how hard the clip goes)
 }}
@@ -252,7 +257,7 @@ def intro_line(case, streamer, charge):
 
 
 def ruling_line(ruling, verdict, score):
-    return f"{ruling} The verdict: {verdict.title()}. {score} out of ten. Overrule me in the comments."
+    return f"{ruling} Verdict: {verdict.title()}. {score} out of ten. Overrule me in the comments."
 
 
 def _pcm_to_wav(pcm, path, rate=24000):
@@ -330,14 +335,34 @@ def edge_tts_voice(text, out_wav, jcfg):
     return False, "edge-tts failed"
 
 
+TIGHTEN = ("silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.3:"
+           "stop_threshold=-45dB:stop_silence=0.22,atempo={tempo}")
+
+
+def tighten(path, tempo):
+    """Cut long dramatic pauses and speed up slightly so the judge doesn't drag."""
+    tmp = path[:-4] + ".tight.wav"
+    try:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", path, "-af", TIGHTEN.format(tempo=tempo), "-ac", "1",
+                        "-ar", "24000", tmp], check=True, capture_output=True)
+        with wave.open(tmp) as w:
+            if w.getnframes() > 24000 * 0.8:
+                os.replace(tmp, path)
+    except Exception as e:
+        log.warning("judge voice: tighten failed (%s); keeping raw audio", type(e).__name__)
+
+
 def voice(text, out_wav, jcfg):
     """Returns engine label, or None when every voice failed (text only)."""
+    tempo = str(jcfg.get("tempo", 1.08))
     ok, why = gemini_tts(text, out_wav, jcfg)
     if ok:
+        tighten(out_wav, tempo)
         return why
     log.warning("judge voice: Gemini TTS failed (%s); trying edge-tts backup", why)
     ok, why = edge_tts_voice(text, out_wav, jcfg)
     if ok:
+        tighten(out_wav, tempo)
         return why
     log.warning("judge voice: every voice failed; text only")
     return None
