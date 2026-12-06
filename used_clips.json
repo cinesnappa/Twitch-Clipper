@@ -1,1 +1,23 @@
-{"next_case": 1, "clips": {}}
+{
+ "next_case": 4,
+ "clips": {
+  "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
+   "date": "2026-12-06",
+   "login": "yogscast",
+   "file": "2026-12-06_1230_yogscast.mp4",
+   "case": 1
+  },
+  "RelentlessTentativeSpindleUWot-rRH4SKv8s8LUM9Rt": {
+   "date": "2026-12-06",
+   "login": "ludwig",
+   "file": "2026-12-06_1530_ludwig.mp4",
+   "case": 2
+  },
+  "LivelyFairBeanSeemsGood-1FCEjfboSrlyf6d7": {
+   "date": "2026-12-06",
+   "login": "ow_esports",
+   "file": "2026-12-06_2030_ow_esports.mp4",
+   "case": 3
+  }
+ }
+}

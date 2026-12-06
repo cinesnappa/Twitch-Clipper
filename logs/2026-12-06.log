@@ -15,3 +15,36 @@
 21:43:24 ERROR   STOPPING: 3 failures in a row
 21:43:24 INFO    made 0/3 new clip(s)
 21:43:24 INFO    schedule.json: []
+21:52:17 INFO    === TwitchClipper run 2026-12-06 (UK time 21:52) ===
+21:52:17 INFO    twitch: app token ok
+21:52:17 INFO    twitch: 60 live en streams to scan
+21:52:27 INFO    twitch: 27 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 215, 'used': 0, 'views': 636, 'game': 0, 'title': 0})
+21:52:27 INFO    clip 1: Yogscast | Just Chatting | Asmongold | 17929 views | 51s -> slot 12:30, case 001
+21:52:28 INFO      downloaded 50.7s 1920x1080 audio=True
+21:52:33 INFO    whisper: loaded small in 5s
+21:52:41 INFO      transcript: 149 words
+21:52:41 WARNING gemini copy: gemini-2.5-flash HTTP 404
+21:52:42 WARNING gemini copy: gemini-flash-latest HTTP 503
+21:52:48 INFO    gemini copy: ok (gemini-3.5-flash)
+21:54:42 INFO    judge: case 001 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 114s)
+21:54:42 INFO      wrote 2026-12-06_1230_yogscast.mp4 (90.8s, 53 caption lines)
+21:54:42 INFO    clip 2: Ludwig | Fast53 | Ludwig kidnaps musicians for charity | 17427 views | 50s -> slot 15:30, case 002
+21:54:43 INFO      downloaded 49.6s 1920x1080 audio=True
+21:54:49 INFO      transcript: 100 words
+21:54:49 WARNING gemini copy: gemini-2.5-flash HTTP 404
+21:54:50 WARNING gemini copy: gemini-flash-latest HTTP 503
+21:56:20 WARNING gemini copy: gemini-3.5-flash ReadTimeout
+21:56:25 INFO    gemini copy: ok (gemini-3.6-flash)
+21:58:24 INFO    judge: case 002 NOT GUILTY 9/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 118s)
+21:58:24 INFO      wrote 2026-12-06_1530_ludwig.mp4 (97.9s, 36 caption lines)
+21:58:24 INFO    clip 3: ow_esports | Overwatch | Jake gets really excited about a Kellan Primal | 4040 views | 39s -> slot 20:30, case 003
+21:58:25 INFO      downloaded 39.2s 1920x1080 audio=True
+21:58:32 INFO      transcript: 116 words
+21:58:32 WARNING gemini copy: gemini-2.5-flash HTTP 404
+21:58:46 WARNING gemini copy: gemini-flash-latest HTTP 503
+22:00:16 WARNING gemini copy: gemini-3.5-flash ReadTimeout
+22:00:39 INFO    gemini copy: ok (gemini-3.6-flash)
+22:02:26 INFO    judge: case 003 NOT GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 106s)
+22:02:26 INFO      wrote 2026-12-06_2030_ow_esports.mp4 (82.8s, 40 caption lines)
+22:02:26 INFO    made 3/3 new clip(s)
+22:02:26 INFO    schedule.json: [('12:30', '2026-12-06_1230_yogscast.mp4'), ('15:30', '2026-12-06_1530_ludwig.mp4'), ('20:30', '2026-12-06_2030_ow_esports.mp4')]
