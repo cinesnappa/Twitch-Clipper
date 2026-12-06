@@ -1,0 +1,25 @@
+{
+  "clips_per_day": 3,
+  "slots": ["12:30", "15:30", "20:30"],
+  "timezone": "Europe/London",
+  "language": "en",
+  "lookback_hours": 36,
+  "top_streams_to_scan": 60,
+  "clips_per_streamer_to_scan": 20,
+  "min_views": 300,
+  "min_duration": 8,
+  "max_duration": 55,
+  "max_candidates_to_try": 10,
+  "stop_after_consecutive_failures": 3,
+  "blocked_content_labels": ["SexualThemes", "Gambling", "DrugsIntoxication", "ViolentGraphic"],
+  "blocked_games": ["Pools, Hot Tubs, and Beaches", "ASMR", "Slots", "Virtual Casino", "Casino"],
+  "blocked_title_words": ["nsfw", "18+", "onlyfans", "nude", "naked", "boobs", "thirst", "sexy", "porn"],
+  "whisper_model": "small",
+  "gemini_text_models": ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"],
+  "judge": {
+    "gemini_voice": "Charon",
+    "gemini_tts_models": ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"],
+    "edge_voice": "en-US-ChristopherNeural",
+    "style": "Read this as a stern, deep, deadpan robot courtroom judge, slow and dramatic, with short pauses"
+  }
+}
