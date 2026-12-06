@@ -26,6 +26,7 @@ JUDGE_CLOSED = ROOT / "assets" / "judge" / "judge_closed.png"
 JUDGE_OPEN = ROOT / "assets" / "judge" / "judge_open.png"
 
 W, H, FPS = 1080, 1920, 30
+MAX_TOTAL = 89.0  # Facebook Reels: 3-90 s
 VO_DELAY = 0.35
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "7M", "-bufsize", "14M", "-pix_fmt", "yuv420p", "-r", str(FPS),
        "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
@@ -338,6 +339,16 @@ def render_short(src, work, out, *, case, streamer, login, charge, hook, ruling,
     d1 = round(vo1 + VO_DELAY + 0.55, 2)
     _still_segment(work / "intro_bg.png", work / "seg1.mp4", intro_wav, d1, 500, ((W - 500) // 2, H - 625 - 40))
 
+    # keep the whole Short under Facebook's 90 s Reel limit: trim the end of the clip if needed
+    vo3 = wav_duration(ruling_wav) if ruling_wav else 6.0
+    d3 = round(vo3 + VO_DELAY + 1.4, 2)
+    budget = MAX_TOTAL - d1 - d3
+    if dur > budget:
+        if budget < 8:
+            raise RuntimeError(f"judge segments too long ({d1}s + {d3}s)")
+        log.info("  trimming clip %.1fs -> %.1fs to stay under %ss", dur, budget, MAX_TOTAL)
+        dur = round(budget, 2)
+
     # 2. clip
     header_png(work / "header.png", hook, case, login)
     n_caps = write_ass(words, work / "caps.ass")
@@ -366,8 +377,6 @@ def render_short(src, work, out, *, case, streamer, login, charge, hook, ruling,
     stamp_png(work / "stamp.png", verdict, score)
     stamp_png(work / "stamp_big.png", verdict, score, scale=1.28)
     gavel_wav(work / "gavel.wav")
-    vo3 = wav_duration(ruling_wav) if ruling_wav else 6.0
-    d3 = round(vo3 + VO_DELAY + 1.4, 2)
     t_stamp = round(max(1.0, VO_DELAY + vo3 - 3.6), 2)
     extra = (f";[b1][3:v]overlay=0:0:enable='between(t,{t_stamp},{t_stamp + 0.09})'[b2]"
              f";[b2][4:v]overlay=0:0:enable='gte(t,{t_stamp + 0.09})'[v]")
@@ -379,6 +388,6 @@ def render_short(src, work, out, *, case, streamer, login, charge, hook, ruling,
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", "list.txt", "-c", "copy",
          "-movflags", "+faststart", str(pathlib.Path(out).resolve())], cwd=work)
     final = probe(out)
-    if final["width"] != W or final["height"] != H or not final["has_audio"] or final["duration"] < dur:
+    if final["width"] != W or final["height"] != H or not final["has_audio"] or final["duration"] < dur or final["duration"] > 90:
         raise RuntimeError(f"bad output {final}")
     return {"duration": round(final["duration"], 2), "captions": n_caps, "intro_s": d1, "ruling_s": d3}
