@@ -196,7 +196,11 @@ def transcribe(src, work, model_name):
         t = time.time()
         _WHISPER = WhisperModel(model_name, device="cpu", compute_type="int8")
         log.info("whisper: loaded %s in %.0fs", model_name, time.time() - t)
-    segs, _ = _WHISPER.transcribe(str(wav), language="en", word_timestamps=True, vad_filter=True,
+    import wave
+    import numpy as np
+    with wave.open(str(wav)) as w:  # decode ourselves: newer PyAV breaks faster-whisper's own decoder
+        audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+    segs, _ = _WHISPER.transcribe(audio, language="en", word_timestamps=True, vad_filter=True,
                                   condition_on_previous_text=False)
     words, text = [], []
     for s in segs:
