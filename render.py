@@ -27,7 +27,7 @@ JUDGE_OPEN = ROOT / "assets" / "judge" / "judge_open.png"
 
 W, H, FPS = 1080, 1920, 30
 VO_DELAY = 0.35
-ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
+ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "7M", "-bufsize", "14M", "-pix_fmt", "yuv420p", "-r", str(FPS),
        "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
 STAMP_COLORS = {"GUILTY": (226, 38, 38), "NOT GUILTY": (34, 197, 94), "CASE DISMISSED": (59, 130, 246)}
 
