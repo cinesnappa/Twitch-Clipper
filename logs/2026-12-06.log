@@ -1,0 +1,17 @@
+21:43:09 INFO    === TwitchClipper run 2026-12-06 (UK time 21:43) ===
+21:43:09 INFO    twitch: app token ok
+21:43:09 INFO    twitch: 60 live en streams to scan
+21:43:16 INFO    twitch: 25 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 218, 'used': 0, 'views': 636, 'game': 0, 'title': 0})
+21:43:16 INFO    clip 1: Yogscast | Just Chatting | Asmongold | 17682 views | 51s -> slot 12:30, case 001
+21:43:17 INFO      downloaded 50.7s 1920x1080 audio=True
+21:43:22 INFO    whisper: loaded small in 5s
+21:43:22 ERROR     FAILED (1 in a row): open() got an unexpected keyword argument 'metadata_errors'
+21:43:22 INFO    clip 2: Ludwig | Fast53 | Ludwig kidnaps musicians for charity | 17337 views | 50s -> slot 12:30, case 001
+21:43:23 INFO      downloaded 49.6s 1920x1080 audio=True
+21:43:23 ERROR     FAILED (2 in a row): open() got an unexpected keyword argument 'metadata_errors'
+21:43:23 INFO    clip 3: ow_esports | Overwatch | Jake gets really excited about a Kellan Primal | 4038 views | 39s -> slot 12:30, case 001
+21:43:24 INFO      downloaded 39.2s 1920x1080 audio=True
+21:43:24 ERROR     FAILED (3 in a row): open() got an unexpected keyword argument 'metadata_errors'
+21:43:24 ERROR   STOPPING: 3 failures in a row
+21:43:24 INFO    made 0/3 new clip(s)
+21:43:24 INFO    schedule.json: []
