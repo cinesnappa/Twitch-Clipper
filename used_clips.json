@@ -1,5 +1,5 @@
 {
- "next_case": 4,
+ "next_case": 7,
  "clips": {
   "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
    "date": "2026-12-06",
@@ -18,6 +18,24 @@
    "login": "ow_esports",
    "file": "2026-12-06_2030_ow_esports.mp4",
    "case": 3
+  },
+  "SuccessfulHeartlessJuiceYee-ZNpqCc7HFVkSvB5E": {
+   "date": "2026-12-07",
+   "login": "yogscast",
+   "file": "2026-12-07_1230_yogscast.mp4",
+   "case": 4
+  },
+  "InspiringSillyBubbleteaVoteNay--vq-Dd95SO3LHGZd": {
+   "date": "2026-12-07",
+   "login": "ohnepixel",
+   "file": "2026-12-07_1530_ohnepixel.mp4",
+   "case": 5
+  },
+  "SuspiciousMoldyWoodcockUncleNox-lAl-aCzug3xBI01z": {
+   "date": "2026-12-07",
+   "login": "chess",
+   "file": "2026-12-07_2030_chess.mp4",
+   "case": 6
   }
  }
 }

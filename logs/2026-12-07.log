@@ -1,0 +1,31 @@
+16:06:06 INFO    === TwitchClipper run 2026-12-07 (UK time 16:06) ===
+16:06:06 INFO    twitch: app token ok
+16:06:07 INFO    twitch: 60 live en streams to scan
+16:06:13 INFO    twitch: 5 candidate clips (skipped {'labels': 1, 'lang': 0, 'dur': 150, 'used': 1, 'views': 528, 'game': 0, 'title': 0})
+16:06:13 INFO    clip 1: Yogscast | Just Chatting | Is Lewis still here? | 1900 views | 22s -> slot 12:30, case 004
+16:06:14 INFO      downloaded 21.9s 1920x1080 audio=True
+16:06:15 INFO    whisper: loaded small in 1s
+16:06:18 INFO      transcript: 40 words
+16:06:19 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:06:20 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:06:30 INFO    gemini copy: ok (gemini-3.6-flash)
+16:08:18 INFO    judge: case 004 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 109s)
+16:08:18 INFO      wrote 2026-12-07_1230_yogscast.mp4 (44.3s, 15 caption lines)
+16:08:18 INFO    clip 2: ohnePixel | Counter-Strike | donk3k | 674 views | 24s -> slot 15:30, case 005
+16:08:19 INFO      downloaded 23.8s 1920x1080 audio=True
+16:08:23 INFO      transcript: 64 words
+16:08:26 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:08:26 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:08:32 INFO    gemini copy: ok (gemini-3.6-flash)
+16:10:16 INFO    judge: case 005 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 104s)
+16:10:16 INFO      wrote 2026-12-07_1530_ohnepixel.mp4 (47.0s, 22 caption lines)
+16:10:16 INFO    clip 3: Chess | Chess | Petroff in Game 10 | 494 views | 30s -> slot 20:30, case 006
+16:10:17 INFO      downloaded 30.5s 1920x1080 audio=True
+16:10:23 INFO      transcript: 63 words
+16:10:26 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:10:27 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:10:33 INFO    gemini copy: ok (gemini-3.6-flash)
+16:12:58 INFO    judge: case 006 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 145s)
+16:12:58 INFO      wrote 2026-12-07_2030_chess.mp4 (59.0s, 25 caption lines)
+16:12:58 INFO    made 3/3 new clip(s)
+16:12:58 INFO    schedule.json: [('12:30', '2026-12-07_1230_yogscast.mp4'), ('15:30', '2026-12-07_1530_ohnepixel.mp4'), ('20:30', '2026-12-07_2030_chess.mp4')]
