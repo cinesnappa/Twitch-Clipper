@@ -2,8 +2,8 @@ name: TwitchClipper daily
 
 on:
   schedule:
-    - cron: "15 9 * * *"    # 10:15 UK in summer (BST)
-    - cron: "15 10 * * *"   # 10:15 UK in winter (GMT); the gate below skips whichever is not needed
+    - cron: "0 8 * * *"     # 09:00 UK in summer (BST)
+    - cron: "0 9 * * *"     # 09:00 UK in winter (GMT); the gate below skips whichever is not needed
   workflow_dispatch:
     inputs:
       force:
@@ -38,8 +38,8 @@ jobs:
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
           RUN=true
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "$HOUR" -lt 10 ]; then
-              echo "Scheduled run at $(TZ=Europe/London date +%H:%M) UK is before 10:00 - skipping (the other cron covers it)"; RUN=false
+            if [ "$HOUR" -lt 9 ]; then
+              echo "Scheduled run at $(TZ=Europe/London date +%H:%M) UK is before 09:00 - skipping (the other cron covers it)"; RUN=false
             elif gh release view "clips-$DATE" --json assets --jq '.assets[].name' 2>/dev/null | grep -q '^schedule.json$'; then
               echo "clips-$DATE already published - skipping"; RUN=false
             fi
