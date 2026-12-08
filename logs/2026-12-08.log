@@ -1,0 +1,37 @@
+16:08:50 INFO    === TwitchClipper run 2026-12-08 (UK time 16:08) ===
+16:08:50 INFO    twitch: app token ok
+16:08:51 INFO    twitch: 60 live en streams to scan
+16:09:00 INFO    twitch: 10 candidate clips (skipped {'labels': 3, 'lang': 0, 'dur': 179, 'used': 0, 'views': 478, 'game': 0, 'title': 0})
+16:09:00 INFO    clip 1: Caedrel | Fortnite | 🔴TAKING OVER FORTNITE FT @OHNEPIXEL GOD GAMERS #EpicPartner  | 3031 views | 30s -> slot 12:30, case 007
+16:09:02 INFO      downloaded 30.0s 1920x1080 audio=True
+16:09:03 INFO    whisper: loaded small in 1s
+16:09:05 INFO      transcript: 57 words
+16:09:06 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:10:06 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:10:14 INFO    gemini copy: ok (gemini-3.6-flash)
+16:11:45 INFO    judge: case 007 GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 90s)
+16:11:45 INFO      wrote 2026-12-08_1230_caedrel.mp4 (58.4s, 23 caption lines)
+16:11:45 INFO    clip 2: fanfan | Grand Theft Auto VI | fanfan: Looking · Grand Theft Auto VI | 959 views | 30s -> slot 15:30, case 008
+16:11:46 INFO      downloaded 30.0s 1920x1080 audio=True
+16:11:48 INFO      transcript: 32 words
+16:11:48 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:11:49 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:12:17 INFO    gemini copy: ok (gemini-3.6-flash)
+16:13:29 INFO    judge: case 008 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 71s)
+16:13:29 INFO      wrote 2026-12-08_1530_fanfan.mp4 (55.2s, 13 caption lines)
+16:13:29 INFO    clip 3: Yogscast | GeoGuessr | 2 million | 889 views | 51s -> slot 20:30, case 009
+16:13:30 INFO      downloaded 50.9s 1920x1080 audio=True
+16:13:35 INFO      transcript: 82 words
+16:13:36 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:13:36 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:14:36 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+16:14:37 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:14:37 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:14:37 INFO    gemini copy: retrying in 20s
+16:15:00 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:15:01 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:15:43 INFO    gemini copy: ok (gemini-3.6-flash)
+16:17:27 INFO    judge: case 009 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 104s)
+16:17:27 INFO      wrote 2026-12-08_2030_yogscast.mp4 (75.8s, 30 caption lines)
+16:17:27 INFO    made 3/3 new clip(s)
+16:17:27 INFO    schedule.json: [('12:30', '2026-12-08_1230_caedrel.mp4'), ('15:30', '2026-12-08_1530_fanfan.mp4'), ('20:30', '2026-12-08_2030_yogscast.mp4')]
