@@ -4,3 +4,9 @@
 09:26:20 INFO    twitch: 0 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 151, 'used': 1, 'views': 480, 'game': 0, 'title': 0})
 09:26:20 INFO    made 0/3 new clip(s)
 09:26:20 INFO    schedule.json: []
+09:29:00 INFO    === TwitchClipper run 2026-12-09 (UK time 09:29) ===
+09:29:00 INFO    twitch: app token ok
+09:29:00 INFO    twitch: 60 live en streams to scan
+09:29:09 INFO    twitch: 0 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 151, 'used': 1, 'views': 496, 'game': 0, 'title': 0})
+09:29:09 INFO    made 0/3 new clip(s)
+09:29:09 INFO    schedule.json: []
