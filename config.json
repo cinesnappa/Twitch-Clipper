@@ -6,7 +6,7 @@
   "lookback_hours": 72,
   "top_streams_to_scan": 60,
   "clips_per_streamer_to_scan": 20,
-  "min_views": 5000,
+  "min_views": 1000,
   "min_duration": 8,
   "max_duration": 55,
   "max_candidates_to_try": 10,
