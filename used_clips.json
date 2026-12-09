@@ -1,5 +1,5 @@
 {
- "next_case": 10,
+ "next_case": 13,
  "clips": {
   "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
    "date": "2026-12-06",
@@ -54,6 +54,24 @@
    "login": "yogscast",
    "file": "2026-12-08_2030_yogscast.mp4",
    "case": 9
+  },
+  "OpenDrabPlumageSpicyBoy-6priV4Zf6ZJMgL2L": {
+   "date": "2026-12-09",
+   "login": "datmodz",
+   "file": "2026-12-09_1230_datmodz.mp4",
+   "case": 10
+  },
+  "LittleHumbleOysterHoneyBadger-psoYcoBVMWAhppxu": {
+   "date": "2026-12-09",
+   "login": "arky",
+   "file": "2026-12-09_1530_arky.mp4",
+   "case": 11
+  },
+  "FitIntelligentDunlinTF2John-otu2al8anWqJTM0y": {
+   "date": "2026-12-09",
+   "login": "dakillzor",
+   "file": "2026-12-09_2030_dakillzor.mp4",
+   "case": 12
   }
  }
 }

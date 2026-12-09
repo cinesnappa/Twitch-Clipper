@@ -10,3 +10,34 @@
 09:29:09 INFO    twitch: 0 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 151, 'used': 1, 'views': 496, 'game': 0, 'title': 0})
 09:29:09 INFO    made 0/3 new clip(s)
 09:29:09 INFO    schedule.json: []
+09:31:11 INFO    === TwitchClipper run 2026-12-09 (UK time 09:31) ===
+09:31:12 INFO    twitch: app token ok
+09:31:12 INFO    twitch: 60 live en streams to scan
+09:31:22 INFO    twitch: 3 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 151, 'used': 1, 'views': 482, 'game': 0, 'title': 0})
+09:31:22 INFO    clip 1: DatModz | Path of Exile 2 | XP being adjusted just before launch 1.0 | 3027 views | 51s -> slot 12:30, case 010
+09:31:23 INFO      downloaded 51.2s 1920x1080 audio=True
+09:31:25 INFO    whisper: loaded small in 1s
+09:31:39 INFO      transcript: 221 words
+09:32:39 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+09:33:25 INFO    gemini copy: ok (gemini-3.7-flash)
+09:37:12 INFO    judge: case 010 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 227s)
+09:37:12 INFO      wrote 2026-12-09_1230_datmodz.mp4 (75.9s, 75 caption lines)
+09:37:12 INFO    clip 2: Arky | Just Chatting | semi caught | 1473 views | 30s -> slot 15:30, case 011
+09:37:13 INFO      downloaded 30.0s 1920x1080 audio=True
+09:37:16 INFO      transcript: 24 words
+09:38:16 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+09:38:19 WARNING gemini copy: gemini-3.7-flash HTTP 503
+09:38:28 INFO    gemini copy: ok (gemini-3.6-flash)
+09:41:48 INFO    judge: case 011 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 199s)
+09:41:48 INFO      wrote 2026-12-09_1530_arky.mp4 (57.3s, 9 caption lines)
+09:41:48 INFO    clip 3: Dakillzor | World of Tanks | GROUP PROJECT | 1140 views | 38s -> slot 20:30, case 012
+09:41:49 INFO      downloaded 37.8s 1920x1080 audio=True
+09:41:58 INFO      transcript: 92 words
+09:42:02 WARNING gemini copy: gemini-3.8-flash HTTP 503
+09:42:33 INFO    gemini copy: ok (gemini-3.7-flash)
+09:44:33 WARNING judge voice: Gemini gemini-2.5-flash-preview-tts ReadTimeout
+09:44:33 WARNING judge voice: Gemini gemini-2.5-pro-preview-tts HTTP 429
+09:47:26 INFO    judge: case 012 GUILTY 7/10 (gemini script, voiced: gemini gemini-3.1-flash-tts-preview Charon / gemini gemini-2.5-flash-preview-tts Charon, 293s)
+09:47:26 INFO      wrote 2026-12-09_2030_dakillzor.mp4 (66.5s, 34 caption lines)
+09:47:26 INFO    made 3/3 new clip(s)
+09:47:26 INFO    schedule.json: [('12:30', '2026-12-09_1230_datmodz.mp4'), ('15:30', '2026-12-09_1530_arky.mp4'), ('20:30', '2026-12-09_2030_dakillzor.mp4')]
