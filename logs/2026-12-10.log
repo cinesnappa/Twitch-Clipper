@@ -1,0 +1,33 @@
+08:43:00 INFO    === TwitchClipper run 2026-12-10 (UK time 08:43) ===
+08:43:00 INFO    twitch: app token ok
+08:43:00 INFO    twitch: 60 live en streams to scan
+08:43:10 INFO    twitch: 7 candidate clips (skipped {'labels': 1, 'lang': 0, 'dur': 165, 'used': 1, 'views': 662, 'game': 0, 'title': 0})
+08:43:10 INFO    clip 1: KaiCenat | Just Chatting | marvel announcement | 60761 views | 29s -> slot 12:30, case 013
+08:43:11 INFO      downloaded 29.4s 1920x1080 audio=True
+08:43:12 INFO    whisper: loaded small in 1s
+08:43:15 INFO      transcript: 42 words
+08:43:16 WARNING gemini copy: gemini-3.8-flash HTTP 503
+08:43:16 WARNING gemini copy: gemini-3.7-flash HTTP 503
+08:43:24 INFO    gemini copy: ok (gemini-3.6-flash)
+08:45:24 WARNING judge voice: Gemini gemini-2.5-flash-preview-tts ReadTimeout
+08:45:24 WARNING judge voice: Gemini gemini-2.5-pro-preview-tts HTTP 429
+08:48:01 INFO    judge: case 013 GUILTY 7/10 (gemini script, voiced: gemini gemini-3.1-flash-tts-preview Charon / gemini gemini-2.5-flash-preview-tts Charon, 277s)
+08:48:01 INFO      wrote 2026-12-10_1230_kaicenat.mp4 (55.4s, 17 caption lines)
+08:48:01 INFO    clip 2: xQc | Just Chatting | hasan selfglazing | 8672 views | 26s -> slot 15:30, case 014
+08:48:02 INFO      downloaded 26.0s 1920x1080 audio=True
+08:48:05 INFO      transcript: 68 words
+08:48:07 WARNING gemini copy: gemini-3.8-flash HTTP 503
+08:48:08 WARNING gemini copy: gemini-3.7-flash HTTP 503
+08:48:15 INFO    gemini copy: ok (gemini-3.6-flash)
+08:51:37 INFO    judge: case 014 CASE DISMISSED 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 201s)
+08:51:37 INFO      wrote 2026-12-10_1530_xqc.mp4 (52.0s, 24 caption lines)
+08:51:37 INFO    clip 3: Ludwig | Just Chatting | Swarm - pixel enjoyers | 3031 views | 13s -> slot 20:30, case 015
+08:51:38 INFO      downloaded 13.5s 1920x1080 audio=True
+08:51:42 INFO      transcript: 32 words
+08:51:43 WARNING gemini copy: gemini-3.8-flash HTTP 503
+08:51:44 WARNING gemini copy: gemini-3.7-flash HTTP 503
+08:51:53 INFO    gemini copy: ok (gemini-3.6-flash)
+08:55:22 INFO    judge: case 015 NOT GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 209s)
+08:55:22 INFO      wrote 2026-12-10_2030_ludwig.mp4 (37.7s, 12 caption lines)
+08:55:22 INFO    made 3/3 new clip(s)
+08:55:22 INFO    schedule.json: [('12:30', '2026-12-10_1230_kaicenat.mp4'), ('15:30', '2026-12-10_1530_xqc.mp4'), ('20:30', '2026-12-10_2030_ludwig.mp4')]
