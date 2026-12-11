@@ -1,0 +1,26 @@
+14:02:27 INFO    === TwitchClipper run 2026-12-11 (UK time 14:02) ===
+14:02:27 INFO    twitch: app token ok
+14:02:27 INFO    twitch: 60 live en streams to scan
+14:02:38 INFO    twitch: 10 candidate clips (skipped {'labels': 0, 'lang': 0, 'dur': 204, 'used': 0, 'views': 695, 'game': 0, 'title': 0})
+14:02:38 INFO    clip 1: PGL | Counter-Strike | Vitality comms | 11786 views | 53s -> slot 12:30, case 016
+14:02:39 INFO      downloaded 53.1s 1920x1080 audio=True
+14:02:41 INFO    whisper: loaded small in 1s
+14:03:16 INFO      transcript: 135 words
+14:04:17 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+14:04:44 INFO    gemini copy: ok (gemini-3.7-flash)
+14:07:19 INFO    judge: case 016 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 155s)
+14:07:19 INFO      wrote 2026-12-11_1230_pgl.mp4 (79.3s, 48 caption lines)
+14:07:19 INFO    clip 2: Shobek | World of Warcraft | Blizz don't touch the dungeons! | 8790 views | 30s -> slot 15:30, case 017
+14:07:20 INFO      downloaded 30.0s 1920x1080 audio=True
+14:07:22 INFO      transcript: 49 words
+14:08:14 INFO    gemini copy: ok (gemini-3.8-flash)
+14:10:19 INFO    judge: case 017 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 125s)
+14:10:19 INFO      wrote 2026-12-11_1530_shobek.mp4 (53.1s, 20 caption lines)
+14:10:19 INFO    clip 3: KaiCenat | Movie Night | THUMB | 8514 views | 30s -> slot 20:30, case 018
+14:10:20 INFO      downloaded 30.0s 1920x1080 audio=True
+14:10:23 INFO      transcript: 47 words
+14:11:03 INFO    gemini copy: ok (gemini-3.8-flash)
+14:12:54 INFO    judge: case 018 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 111s)
+14:12:54 INFO      wrote 2026-12-11_2030_kaicenat.mp4 (59.2s, 18 caption lines)
+14:12:54 INFO    made 3/3 new clip(s)
+14:12:54 INFO    schedule.json: [('12:30', '2026-12-11_1230_pgl.mp4'), ('15:30', '2026-12-11_1530_shobek.mp4'), ('20:30', '2026-12-11_2030_kaicenat.mp4')]
