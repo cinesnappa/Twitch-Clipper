@@ -1,6 +1,6 @@
 # TwitchClipper (CineSnappa · CLIP COURT)
 
-Every day at about 10:15 UK, a GitHub Actions workflow (`.github/workflows/daily.yml`):
+Every day at about 09:00 UK, a GitHub Actions workflow (`.github/workflows/daily.yml`):
 
 1. Finds 3 popular English Twitch clips from the last 36 h with the Helix API (client credentials). It skips clips already in `used_clips.json`, channels with sexual, gambling, drug or graphic-violence labels, and blocked categories. It takes at most one clip per streamer.
 2. Downloads each clip (yt-dlp) and transcribes it (faster-whisper `small`, word timestamps).
