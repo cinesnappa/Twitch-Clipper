@@ -1,0 +1,35 @@
+19:29:41 INFO    === TwitchClipper run 2026-12-16 (UK time 19:29) ===
+19:29:41 INFO    twitch: app token ok
+19:29:41 INFO    twitch: 60 live en streams to scan
+19:29:51 INFO    twitch: 14 candidate clips (skipped {'labels': 0, 'lang': 0, 'dur': 226, 'used': 0, 'views': 760, 'game': 0, 'title': 0})
+19:29:51 INFO    clip 1: Agent00 | Just Chatting | You're Johnny Who?? | 21222 views | 38s -> slot 12:30, case 019
+19:29:52 INFO      downloaded 37.8s 1920x1080 audio=True
+19:29:54 INFO    whisper: loaded small in 1s
+19:30:01 INFO      transcript: 77 words
+19:30:08 INFO    gemini copy: ok (gemini-3.8-flash)
+19:31:35 INFO    judge: case 019 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 88s)
+19:31:35 INFO      wrote 2026-12-16_1230_agent00.mp4 (65.2s, 28 caption lines)
+19:31:35 INFO    clip 2: Quin69 | Path of Exile 2 | 1.0 rip1 | 16705 views | 30s -> slot 15:30, case 020
+19:31:36 INFO      downloaded 30.0s 1920x1080 audio=True
+19:31:41 INFO      transcript: 52 words
+19:32:41 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+19:33:41 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+19:33:42 WARNING gemini copy: gemini-3.6-flash HTTP 503
+19:34:42 WARNING gemini copy: gemini-flash-latest ReadTimeout
+19:34:42 WARNING gemini copy: gemini-2.5-flash HTTP 404
+19:34:42 INFO    gemini copy: retrying in 20s
+19:36:02 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+19:37:02 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+19:37:47 INFO    gemini copy: ok (gemini-3.6-flash)
+19:39:07 INFO    judge: case 020 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 80s)
+19:39:07 INFO      wrote 2026-12-16_1530_quin69.mp4 (55.5s, 19 caption lines)
+19:39:07 INFO    clip 3: forsen | World of Warcraft | TEAM PEPEJA | 9254 views | 32s -> slot 20:30, case 021
+19:39:08 INFO      downloaded 31.9s 1920x1080 audio=True
+19:39:12 INFO      transcript: 40 words
+19:39:12 WARNING gemini copy: gemini-3.8-flash HTTP 503
+19:40:12 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+19:40:48 INFO    gemini copy: ok (gemini-3.6-flash)
+19:42:12 INFO    judge: case 021 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 83s)
+19:42:12 INFO      wrote 2026-12-16_2030_forsen.mp4 (58.2s, 19 caption lines)
+19:42:12 INFO    made 3/3 new clip(s)
+19:42:12 INFO    schedule.json: [('12:30', '2026-12-16_1230_agent00.mp4'), ('15:30', '2026-12-16_1530_quin69.mp4'), ('20:30', '2026-12-16_2030_forsen.mp4')]
