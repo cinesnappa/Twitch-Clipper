@@ -1,0 +1,64 @@
+15:51:19 INFO    === TwitchClipper run 2026-12-17 (UK time 15:51) ===
+15:51:20 INFO    twitch: app token ok
+15:51:20 INFO    twitch: 60 live en streams to scan
+15:51:30 INFO    twitch: 9 candidate clips (skipped {'labels': 0, 'lang': 0, 'dur': 220, 'used': 0, 'views': 708, 'game': 0, 'title': 0})
+15:51:30 INFO    clip 1: Quin69 | Path of Exile 2 | rip2 | 15438 views | 30s -> slot 12:30, case 022
+15:51:32 INFO      downloaded 30.0s 1920x1080 audio=True
+15:51:33 INFO    whisper: loaded small in 1s
+15:51:35 INFO      transcript: 33 words
+15:51:36 WARNING gemini copy: gemini-3.8-flash HTTP 503
+15:52:37 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+15:53:37 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+15:53:37 WARNING gemini copy: gemini-flash-latest HTTP 503
+15:53:37 WARNING gemini copy: gemini-2.5-flash HTTP 404
+15:53:37 INFO    gemini copy: retrying in 20s
+15:54:57 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+15:55:57 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+15:56:57 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+15:57:05 WARNING gemini copy: gemini-flash-latest HTTP 503
+15:57:05 WARNING gemini copy: gemini-2.5-flash HTTP 404
+15:57:05 INFO    gemini copy: retrying in 45s
+15:57:53 WARNING gemini copy: gemini-3.8-flash HTTP 503
+15:57:55 WARNING gemini copy: gemini-3.7-flash HTTP 503
+15:58:55 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+15:59:55 WARNING gemini copy: gemini-flash-latest ReadTimeout
+15:59:56 WARNING gemini copy: gemini-2.5-flash HTTP 404
+15:59:56 INFO    gemini copy: retrying in 90s
+16:02:26 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:02:29 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:02:29 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:02:35 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:02:36 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:02:36 WARNING gemini copy: giving up; using stock lines
+16:03:44 INFO    judge: case 022 GUILTY 8/10 (template script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 68s)
+16:03:44 INFO      wrote 2026-12-17_1230_quin69.mp4 (56.2s, 13 caption lines)
+16:03:44 INFO    clip 2: singsing | Path of Exile 2 | Mageblood | 6414 views | 23s -> slot 15:30, case 023
+16:03:45 INFO      downloaded 23.4s 1920x1080 audio=True
+16:03:46 INFO      transcript: 15 words
+16:03:54 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:04:54 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:05:54 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+16:06:54 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:06:55 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:06:55 INFO    gemini copy: retrying in 20s
+16:08:15 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:08:18 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:08:18 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:09:18 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:09:19 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:09:19 INFO    gemini copy: retrying in 45s
+16:10:10 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:10:41 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:11:25 INFO    gemini copy: ok (gemini-3.6-flash)
+16:12:21 INFO    judge: case 023 GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 56s)
+16:12:21 INFO      wrote 2026-12-17_1530_singsing.mp4 (49.6s, 7 caption lines)
+16:12:21 INFO    clip 3: Caedrel | League of Legends | Real Caedrel take on baus | 3309 views | 30s -> slot 20:30, case 024
+16:12:22 INFO      downloaded 30.0s 1920x1080 audio=True
+16:12:25 INFO      transcript: 58 words
+16:12:26 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:12:26 WARNING gemini copy: gemini-3.7-flash HTTP 429
+16:13:20 INFO    gemini copy: ok (gemini-3.6-flash)
+16:14:27 INFO    judge: case 024 GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 66s)
+16:14:27 INFO      wrote 2026-12-17_2030_caedrel.mp4 (60.6s, 21 caption lines)
+16:14:27 INFO    made 3/3 new clip(s)
+16:14:27 INFO    schedule.json: [('12:30', '2026-12-17_1230_quin69.mp4'), ('15:30', '2026-12-17_1530_singsing.mp4'), ('20:30', '2026-12-17_2030_caedrel.mp4')]
