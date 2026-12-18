@@ -1,5 +1,5 @@
 {
- "next_case": 25,
+ "next_case": 28,
  "clips": {
   "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
    "date": "2026-12-06",
@@ -144,6 +144,24 @@
    "login": "caedrel",
    "file": "2026-12-17_2030_caedrel.mp4",
    "case": 24
+  },
+  "BlueStupidMeerkatChocolateRain-24GVOr1Vo7NydplQ": {
+   "date": "2026-12-18",
+   "login": "forsen",
+   "file": "2026-12-18_1230_forsen.mp4",
+   "case": 25
+  },
+  "VibrantJollySandwichShazBotstix-GGUKbBaCPuxgJXtv": {
+   "date": "2026-12-18",
+   "login": "jokerdtv",
+   "file": "2026-12-18_1530_jokerdtv.mp4",
+   "case": 26
+  },
+  "YummyInexpensiveArmadilloDogFace-L8OSuAGL2BVQPLAT": {
+   "date": "2026-12-18",
+   "login": "nickmercs",
+   "file": "2026-12-18_2030_nickmercs.mp4",
+   "case": 27
   }
  }
 }

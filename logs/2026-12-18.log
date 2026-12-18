@@ -1,0 +1,43 @@
+15:48:42 INFO    === TwitchClipper run 2026-12-18 (UK time 15:48) ===
+15:48:42 INFO    twitch: app token ok
+15:48:43 INFO    twitch: 60 live en streams to scan
+15:48:53 INFO    twitch: 10 candidate clips (skipped {'labels': 1, 'lang': 0, 'dur': 234, 'used': 2, 'views': 690, 'game': 0, 'title': 0})
+15:48:53 INFO    clip 1: forsen | Just Chatting | sadE | 11012 views | 30s -> slot 12:30, case 025
+15:48:55 INFO      downloaded 30.0s 1920x1080 audio=True
+15:48:56 INFO    whisper: loaded small in 1s
+15:48:56 INFO      transcript: 0 words
+15:49:56 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+15:50:56 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+15:51:56 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+15:52:03 INFO    gemini copy: ok (gemini-flash-latest)
+15:53:38 INFO    judge: case 025 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 95s)
+15:53:38 INFO      wrote 2026-12-18_1230_forsen.mp4 (54.9s, 0 caption lines)
+15:53:38 INFO    clip 2: JokerdTV | World of Warcraft | NINJA LOOT xD | 3748 views | 30s -> slot 15:30, case 026
+15:53:39 INFO      downloaded 30.0s 1920x1080 audio=True
+15:53:42 INFO      transcript: 33 words
+15:53:44 WARNING gemini copy: gemini-3.8-flash HTTP 503
+15:54:07 WARNING gemini copy: gemini-3.7-flash HTTP 503
+15:55:07 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+15:55:11 WARNING gemini copy: gemini-flash-latest HTTP 503
+15:55:11 WARNING gemini copy: gemini-2.5-flash HTTP 404
+15:55:11 INFO    gemini copy: retrying in 20s
+15:55:34 WARNING gemini copy: gemini-3.8-flash HTTP 503
+15:56:18 WARNING gemini copy: gemini-3.7-flash HTTP 503
+15:57:17 INFO    gemini copy: ok (gemini-3.6-flash)
+15:58:33 INFO    judge: case 026 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 76s)
+15:58:33 INFO      wrote 2026-12-18_1530_jokerdtv.mp4 (56.7s, 13 caption lines)
+15:58:33 INFO    clip 3: NICKMERCS | Fortnite | NICKS FORTNITE SETTINGS FOR ROLLER | 3129 views | 32s -> slot 20:30, case 027
+15:58:34 INFO      downloaded 31.9s 1920x1080 audio=True
+15:58:37 INFO      transcript: 31 words
+15:58:41 WARNING gemini copy: gemini-3.8-flash HTTP 503
+15:58:49 WARNING gemini copy: gemini-3.7-flash HTTP 503
+15:59:50 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+16:00:50 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:00:50 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:00:50 INFO    gemini copy: retrying in 20s
+16:02:10 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:02:49 INFO    gemini copy: ok (gemini-3.7-flash)
+16:04:10 INFO    judge: case 027 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 81s)
+16:04:10 INFO      wrote 2026-12-18_2030_nickmercs.mp4 (57.1s, 13 caption lines)
+16:04:10 INFO    made 3/3 new clip(s)
+16:04:10 INFO    schedule.json: [('12:30', '2026-12-18_1230_forsen.mp4'), ('15:30', '2026-12-18_1530_jokerdtv.mp4'), ('20:30', '2026-12-18_2030_nickmercs.mp4')]
