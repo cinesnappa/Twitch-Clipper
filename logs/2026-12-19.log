@@ -1,0 +1,35 @@
+15:00:58 INFO    === TwitchClipper run 2026-12-19 (UK time 15:00) ===
+15:00:58 INFO    twitch: app token ok
+15:00:59 INFO    twitch: 60 live en streams to scan
+15:01:07 INFO    twitch: 7 candidate clips (skipped {'labels': 1, 'lang': 0, 'dur': 245, 'used': 1, 'views': 655, 'game': 0, 'title': 0})
+15:01:07 INFO    clip 1: MissMikkaa | HELLDIVERS 2 | how did she survive for that long? | 2142 views | 53s -> slot 12:30, case 028
+15:01:09 INFO      downloaded 52.8s 1920x1080 audio=True
+15:01:10 INFO    whisper: loaded small in 1s
+15:01:13 INFO      transcript: 20 words
+15:02:14 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+15:03:14 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+15:04:14 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+15:05:14 WARNING gemini copy: gemini-flash-latest ReadTimeout
+15:05:14 WARNING gemini copy: gemini-2.5-flash HTTP 404
+15:05:14 INFO    gemini copy: retrying in 20s
+15:05:37 WARNING gemini copy: gemini-3.8-flash HTTP 503
+15:05:39 WARNING gemini copy: gemini-3.7-flash HTTP 503
+15:06:39 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+15:07:29 INFO    gemini copy: ok (gemini-flash-latest)
+15:09:38 INFO    judge: case 028 NOT GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 129s)
+15:09:38 INFO      wrote 2026-12-19_1230_missmikkaa.mp4 (78.4s, 9 caption lines)
+15:09:38 INFO    clip 2: singsing | Path of Exile 2 | headhunter | 2045 views | 41s -> slot 15:30, case 029
+15:09:39 INFO      downloaded 41.1s 1920x1080 audio=True
+15:09:44 INFO      transcript: 48 words
+15:10:44 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+15:10:53 INFO    gemini copy: ok (gemini-3.7-flash)
+15:12:35 INFO    judge: case 029 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 101s)
+15:12:35 INFO      wrote 2026-12-19_1530_singsing.mp4 (66.5s, 18 caption lines)
+15:12:35 INFO    clip 3: DunkOrSlam | Noita | Challenge Clip | 1594 views | 35s -> slot 20:30, case 030
+15:12:36 INFO      downloaded 34.8s 1920x1080 audio=True
+15:12:45 INFO      transcript: 105 words
+15:13:35 INFO    gemini copy: ok (gemini-3.8-flash)
+15:15:04 INFO    judge: case 030 CASE DISMISSED 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 89s)
+15:15:04 INFO      wrote 2026-12-19_2030_dunkorslam.mp4 (63.0s, 36 caption lines)
+15:15:04 INFO    made 3/3 new clip(s)
+15:15:04 INFO    schedule.json: [('12:30', '2026-12-19_1230_missmikkaa.mp4'), ('15:30', '2026-12-19_1530_singsing.mp4'), ('20:30', '2026-12-19_2030_dunkorslam.mp4')]

@@ -1,5 +1,5 @@
 {
- "next_case": 28,
+ "next_case": 31,
  "clips": {
   "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
    "date": "2026-12-06",
@@ -162,6 +162,24 @@
    "login": "nickmercs",
    "file": "2026-12-18_2030_nickmercs.mp4",
    "case": 27
+  },
+  "GiantCrazyRadishTBTacoLeft-b03dEPTAkW6PES9l": {
+   "date": "2026-12-19",
+   "login": "missmikkaa",
+   "file": "2026-12-19_1230_missmikkaa.mp4",
+   "case": 28
+  },
+  "PowerfulStormyTomatoPupper-1exAypH7RbL4140h": {
+   "date": "2026-12-19",
+   "login": "singsing",
+   "file": "2026-12-19_1530_singsing.mp4",
+   "case": 29
+  },
+  "FamousResilientLobsterTakeNRG-b9x5QTdoqxj4KuIB": {
+   "date": "2026-12-19",
+   "login": "dunkorslam",
+   "file": "2026-12-19_2030_dunkorslam.mp4",
+   "case": 30
   }
  }
 }
