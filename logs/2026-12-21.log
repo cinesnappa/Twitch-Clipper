@@ -1,0 +1,34 @@
+19:04:03 INFO    === TwitchClipper run 2026-12-21 (UK time 19:04) ===
+19:04:03 INFO    twitch: app token ok
+19:04:03 INFO    twitch: 60 live en streams to scan
+19:04:10 INFO    twitch: 16 candidate clips (skipped {'labels': 1, 'lang': 0, 'dur': 290, 'used': 0, 'views': 675, 'game': 0, 'title': 0})
+19:04:10 INFO    clip 1: Chess | Chess | Magnus Get's Matted in One | 7125 views | 30s -> slot 12:30, case 034
+19:04:11 INFO      downloaded 30.0s 1920x1080 audio=True
+19:04:13 INFO    whisper: loaded small in 1s
+19:04:19 INFO      transcript: 66 words
+19:05:19 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+19:05:23 WARNING gemini copy: gemini-3.7-flash HTTP 503
+19:06:16 WARNING gemini copy: gemini-3.6-flash HTTP 503
+19:06:17 WARNING gemini copy: gemini-flash-latest HTTP 503
+19:06:17 WARNING gemini copy: gemini-2.5-flash HTTP 404
+19:06:17 INFO    gemini copy: retrying in 20s
+19:06:38 WARNING gemini copy: gemini-3.8-flash HTTP 503
+19:07:38 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+19:08:38 INFO    gemini copy: ok (gemini-3.6-flash)
+19:09:57 INFO    judge: case 034 GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 78s)
+19:09:57 INFO      wrote 2026-12-21_1230_chess.mp4 (55.0s, 23 caption lines)
+19:09:57 INFO    clip 2: KaiCenat | Just Chatting | ??? | 6967 views | 24s -> slot 15:30, case 035
+19:09:58 INFO      downloaded 23.9s 1920x1080 audio=True
+19:10:03 INFO      transcript: 62 words
+19:11:03 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+19:11:38 INFO    gemini copy: ok (gemini-3.7-flash)
+19:12:51 INFO    judge: case 035 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 73s)
+19:12:51 INFO      wrote 2026-12-21_1530_kaicenat.mp4 (49.6s, 23 caption lines)
+19:12:51 INFO    clip 3: Fanum | IRL | ron kai calling you out | 5156 views | 31s -> slot 20:30, case 036
+19:12:52 INFO      downloaded 31.3s 1920x1080 audio=True
+19:12:58 INFO      transcript: 75 words
+19:13:43 INFO    gemini copy: ok (gemini-3.8-flash)
+19:15:07 INFO    judge: case 036 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 84s)
+19:15:07 INFO      wrote 2026-12-21_2030_fanum.mp4 (56.1s, 27 caption lines)
+19:15:07 INFO    made 3/3 new clip(s)
+19:15:07 INFO    schedule.json: [('12:30', '2026-12-21_1230_chess.mp4'), ('15:30', '2026-12-21_1530_kaicenat.mp4'), ('20:30', '2026-12-21_2030_fanum.mp4')]
