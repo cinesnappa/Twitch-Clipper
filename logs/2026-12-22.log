@@ -1,0 +1,61 @@
+16:52:09 INFO    === TwitchClipper run 2026-12-22 (UK time 16:52) ===
+16:52:09 INFO    twitch: app token ok
+16:52:09 INFO    twitch: 60 live en streams to scan
+16:52:18 INFO    twitch: 13 candidate clips (skipped {'labels': 5, 'lang': 0, 'dur': 234, 'used': 0, 'views': 610, 'game': 0, 'title': 0})
+16:52:18 INFO    clip 1: Quin69 | Path of Exile 2 | rip3 | 17325 views | 35s -> slot 12:30, case 037
+16:52:20 INFO      downloaded 35.4s 1920x1080 audio=True
+16:52:21 INFO    whisper: loaded small in 1s
+16:52:25 INFO      transcript: 37 words
+16:53:25 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:53:32 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:53:32 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:54:16 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:54:17 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:54:17 INFO    gemini copy: retrying in 20s
+16:55:34 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:55:36 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:56:36 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+16:57:36 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:57:36 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:57:36 INFO    gemini copy: retrying in 45s
+16:58:39 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:58:39 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:59:02 INFO    gemini copy: ok (gemini-3.6-flash)
+17:00:33 INFO    judge: case 037 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 91s)
+17:00:33 INFO      wrote 2026-12-22_1230_quin69.mp4 (61.3s, 15 caption lines)
+17:00:33 INFO    clip 2: BarbarousKing | Grand Theft Auto VI | Triangle Boost | 3977 views | 17s -> slot 15:30, case 038
+17:00:34 INFO      downloaded 16.6s 1920x1080 audio=True
+17:00:37 INFO      transcript: 9 words
+17:01:37 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+17:01:38 WARNING gemini copy: gemini-3.7-flash HTTP 503
+17:02:38 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+17:02:39 WARNING gemini copy: gemini-flash-latest HTTP 503
+17:02:39 WARNING gemini copy: gemini-2.5-flash HTTP 404
+17:02:39 INFO    gemini copy: retrying in 20s
+17:03:01 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:04:01 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+17:05:02 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+17:06:02 WARNING gemini copy: gemini-flash-latest ReadTimeout
+17:06:02 WARNING gemini copy: gemini-2.5-flash HTTP 404
+17:06:02 INFO    gemini copy: retrying in 45s
+17:06:49 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:07:49 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+17:08:19 INFO    gemini copy: ok (gemini-3.6-flash)
+17:09:48 INFO    judge: case 038 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 88s)
+17:09:48 INFO      wrote 2026-12-22_1530_barbarousking.mp4 (44.4s, 4 caption lines)
+17:09:48 INFO    clip 3: Camy | Call of Duty: Warzone | water under the bridge | 2627 views | 30s -> slot 20:30, case 039
+17:09:49 INFO      downloaded 30.0s 1920x1080 audio=True
+17:09:51 INFO      transcript: 7 words
+17:09:53 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:09:54 WARNING gemini copy: gemini-3.7-flash HTTP 503
+17:10:00 WARNING gemini copy: gemini-3.6-flash HTTP 503
+17:10:04 WARNING gemini copy: gemini-flash-latest HTTP 503
+17:10:04 WARNING gemini copy: gemini-2.5-flash HTTP 404
+17:10:04 INFO    gemini copy: retrying in 20s
+17:11:11 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:11:11 WARNING gemini copy: gemini-3.7-flash HTTP 503
+17:11:58 INFO    gemini copy: ok (gemini-3.6-flash)
+17:13:28 INFO    judge: case 039 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 90s)
+17:13:28 INFO      wrote 2026-12-22_2030_camy.mp4 (58.3s, 3 caption lines)
+17:13:28 INFO    made 3/3 new clip(s)
+17:13:28 INFO    schedule.json: [('12:30', '2026-12-22_1230_quin69.mp4'), ('15:30', '2026-12-22_1530_barbarousking.mp4'), ('20:30', '2026-12-22_2030_camy.mp4')]
