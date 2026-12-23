@@ -1,0 +1,55 @@
+16:41:09 INFO    === TwitchClipper run 2026-12-23 (UK time 16:41) ===
+16:41:09 INFO    twitch: app token ok
+16:41:09 INFO    twitch: 60 live en streams to scan
+16:41:19 INFO    twitch: 8 candidate clips (skipped {'labels': 3, 'lang': 0, 'dur': 217, 'used': 1, 'views': 607, 'game': 0, 'title': 0})
+16:41:19 INFO    clip 1: richyidk | Fortnite | Kiss | 9249 views | 30s -> slot 12:30, case 040
+16:41:20 INFO      downloaded 30.0s 1920x1080 audio=True
+16:41:21 INFO    whisper: loaded small in 1s
+16:41:23 INFO      transcript: 39 words
+16:42:24 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:43:24 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:44:24 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+16:44:25 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:44:25 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:44:25 INFO    gemini copy: retrying in 20s
+16:44:45 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:44:58 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:45:17 INFO    gemini copy: ok (gemini-3.6-flash)
+16:46:25 INFO    judge: case 040 CASE DISMISSED 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 68s)
+16:46:25 INFO      wrote 2026-12-23_1230_richyidk.mp4 (55.5s, 17 caption lines)
+16:46:25 INFO    clip 2: HutchMF | The Isle | FAFO Sunday. | 3451 views | 30s -> slot 15:30, case 041
+16:46:27 INFO      downloaded 30.0s 1920x1080 audio=True
+16:46:29 INFO      transcript: 37 words
+16:46:29 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:47:29 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:47:30 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:48:30 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:48:30 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:48:30 INFO    gemini copy: retrying in 20s
+16:48:52 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:48:52 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:48:52 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:48:53 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:48:53 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:48:53 INFO    gemini copy: retrying in 45s
+16:49:40 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:49:40 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:50:40 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+16:50:41 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:50:41 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:50:41 INFO    gemini copy: retrying in 90s
+16:52:12 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:52:13 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:52:37 INFO    gemini copy: ok (gemini-3.6-flash)
+16:53:43 INFO    judge: case 041 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 66s)
+16:53:43 INFO      wrote 2026-12-23_1530_hutchmf.mp4 (55.7s, 14 caption lines)
+16:53:43 INFO    clip 3: Tfue | ROB RUN | is he real? | 2159 views | 30s -> slot 20:30, case 042
+16:53:44 INFO      downloaded 30.0s 1920x1080 audio=True
+16:53:46 INFO      transcript: 27 words
+16:54:31 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:54:31 WARNING gemini copy: gemini-3.7-flash HTTP 429
+16:54:52 INFO    gemini copy: ok (gemini-3.6-flash)
+16:55:48 INFO    judge: case 042 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 56s)
+16:55:48 INFO      wrote 2026-12-23_2030_tfue.mp4 (52.6s, 10 caption lines)
+16:55:48 INFO    made 3/3 new clip(s)
+16:55:48 INFO    schedule.json: [('12:30', '2026-12-23_1230_richyidk.mp4'), ('15:30', '2026-12-23_1530_hutchmf.mp4'), ('20:30', '2026-12-23_2030_tfue.mp4')]
