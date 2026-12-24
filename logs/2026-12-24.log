@@ -1,0 +1,31 @@
+16:33:51 INFO    === TwitchClipper run 2026-12-24 (UK time 16:33) ===
+16:33:52 INFO    twitch: app token ok
+16:33:52 INFO    twitch: 60 live en streams to scan
+16:34:01 INFO    twitch: 6 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 255, 'used': 1, 'views': 640, 'game': 0, 'title': 0})
+16:34:01 INFO    clip 1: Quin69 | Path of Exile 2 | rip4 | 20498 views | 20s -> slot 12:30, case 043
+16:34:02 INFO      downloaded 20.0s 1920x1080 audio=True
+16:34:04 INFO    whisper: loaded small in 1s
+16:34:04 INFO      transcript: 0 words
+16:34:53 INFO    gemini copy: ok (gemini-3.8-flash)
+16:36:12 INFO    judge: case 043 GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 79s)
+16:36:12 INFO      wrote 2026-12-24_1230_quin69.mp4 (45.2s, 0 caption lines)
+16:36:12 INFO    clip 2: RealKatieB | Minecraft | WALKS OFF FOR FINAL DEATH LMFAO | 2079 views | 16s -> slot 15:30, case 044
+16:36:14 INFO      downloaded 15.6s 1920x1080 audio=True
+16:36:17 INFO      transcript: 13 words
+16:36:18 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:36:19 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:36:20 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:36:23 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:36:23 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:36:23 INFO    gemini copy: retrying in 20s
+16:36:49 INFO    gemini copy: ok (gemini-3.8-flash)
+16:37:53 INFO    judge: case 044 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 64s)
+16:37:53 INFO      wrote 2026-12-24_1530_realkatieb.mp4 (41.2s, 6 caption lines)
+16:37:53 INFO    clip 3: HutchMF | The Isle | Oh HECK NO!!! | 1890 views | 22s -> slot 20:30, case 045
+16:37:54 INFO      downloaded 21.8s 1920x1080 audio=True
+16:37:57 INFO      transcript: 7 words
+16:38:05 INFO    gemini copy: ok (gemini-3.8-flash)
+16:39:19 INFO    judge: case 045 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 74s)
+16:39:19 INFO      wrote 2026-12-24_2030_hutchmf.mp4 (49.7s, 3 caption lines)
+16:39:19 INFO    made 3/3 new clip(s)
+16:39:19 INFO    schedule.json: [('12:30', '2026-12-24_1230_quin69.mp4'), ('15:30', '2026-12-24_1530_realkatieb.mp4'), ('20:30', '2026-12-24_2030_hutchmf.mp4')]
