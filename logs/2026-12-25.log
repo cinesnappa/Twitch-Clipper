@@ -1,0 +1,68 @@
+16:38:21 INFO    === TwitchClipper run 2026-12-25 (UK time 16:38) ===
+16:38:21 INFO    twitch: app token ok
+16:38:21 INFO    twitch: 60 live en streams to scan
+16:38:31 INFO    twitch: 7 candidate clips (skipped {'labels': 3, 'lang': 0, 'dur': 231, 'used': 1, 'views': 520, 'game': 0, 'title': 0})
+16:38:31 INFO    clip 1: Quin69 | Path of Exile 2 | God gamer encounters the Beast | 25899 views | 16s -> slot 12:30, case 046
+16:38:32 INFO      downloaded 16.0s 1920x1080 audio=True
+16:38:33 INFO    whisper: loaded small in 1s
+16:38:33 INFO      transcript: 0 words
+16:38:35 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:38:37 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:39:01 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:40:01 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:40:01 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:40:01 INFO    gemini copy: retrying in 20s
+16:41:21 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:42:22 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:42:25 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:43:25 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:43:25 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:43:25 INFO    gemini copy: retrying in 45s
+16:45:10 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:45:12 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:45:18 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:46:18 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:46:18 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:46:18 INFO    gemini copy: retrying in 90s
+16:48:48 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:49:48 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:49:55 INFO    gemini copy: ok (gemini-3.6-flash)
+16:50:42 INFO    judge: case 046 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 47s)
+16:50:42 INFO      wrote 2026-12-25_1230_quin69.mp4 (40.1s, 0 caption lines)
+16:50:42 INFO    clip 2: Dantes | League of Legends | ok man, whatever. | 2950 views | 22s -> slot 15:30, case 047
+16:50:43 INFO      downloaded 22.4s 1920x1080 audio=True
+16:50:46 INFO      transcript: 43 words
+16:51:46 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:52:46 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:53:12 INFO    gemini copy: ok (gemini-3.6-flash)
+16:53:12 WARNING   skipped: Gemini flagged unsafe: Clip transcript contains references to self-harm encouraging someone to 'off himself'.
+16:53:12 INFO    clip 3: MissMikkaa | DARK SOULS III | MikkaaGnome | 2052 views | 13s -> slot 15:30, case 047
+16:53:13 INFO      downloaded 12.8s 1920x1080 audio=True
+16:53:15 INFO      transcript: 28 words
+16:53:30 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:54:31 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:55:00 INFO    gemini copy: ok (gemini-3.6-flash)
+16:55:53 INFO    judge: case 047 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 52s)
+16:55:53 INFO      wrote 2026-12-25_1530_missmikkaa.mp4 (42.5s, 10 caption lines)
+16:55:53 INFO    clip 4: GhazzyTV | Path of Exile 2 | pull | 1646 views | 30s -> slot 20:30, case 048
+16:55:54 INFO      downloaded 30.0s 1920x1080 audio=True
+16:55:56 INFO      transcript: 8 words
+16:56:56 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:57:56 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:57:57 WARNING gemini copy: gemini-3.6-flash HTTP 503
+16:58:01 WARNING gemini copy: gemini-flash-latest HTTP 503
+16:58:01 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:58:01 INFO    gemini copy: retrying in 20s
+16:59:21 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+17:00:21 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+17:00:22 WARNING gemini copy: gemini-3.6-flash HTTP 503
+17:00:22 WARNING gemini copy: gemini-flash-latest HTTP 503
+17:00:22 WARNING gemini copy: gemini-2.5-flash HTTP 404
+17:00:22 INFO    gemini copy: retrying in 45s
+17:01:11 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:02:11 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+17:02:30 INFO    gemini copy: ok (gemini-3.6-flash)
+17:03:41 INFO    judge: case 048 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 71s)
+17:03:41 INFO      wrote 2026-12-25_2030_ghazzytv.mp4 (59.9s, 3 caption lines)
+17:03:41 INFO    made 3/3 new clip(s)
+17:03:41 INFO    schedule.json: [('12:30', '2026-12-25_1230_quin69.mp4'), ('15:30', '2026-12-25_1530_missmikkaa.mp4'), ('20:30', '2026-12-25_2030_ghazzytv.mp4')]
