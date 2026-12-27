@@ -1,0 +1,36 @@
+16:16:42 INFO    === TwitchClipper run 2026-12-27 (UK time 16:16) ===
+16:16:42 INFO    twitch: app token ok
+16:16:42 INFO    twitch: 60 live en streams to scan
+16:16:52 INFO    twitch: 10 candidate clips (skipped {'labels': 0, 'lang': 0, 'dur': 248, 'used': 0, 'views': 587, 'game': 0, 'title': 0})
+16:16:52 INFO    clip 1: Quin69 | Path of Exile 2 | rip5 | 16274 views | 23s -> slot 12:30, case 052
+16:16:53 INFO      downloaded 22.8s 1920x1080 audio=True
+16:16:55 INFO    whisper: loaded small in 1s
+16:16:59 INFO      transcript: 45 words
+16:17:03 WARNING gemini copy: gemini-3.8-flash HTTP 503
+16:17:05 WARNING gemini copy: gemini-3.7-flash HTTP 503
+16:17:25 INFO    gemini copy: ok (gemini-3.6-flash)
+16:18:43 INFO    judge: case 052 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 78s)
+16:18:43 INFO      wrote 2026-12-27_1230_quin69.mp4 (51.6s, 16 caption lines)
+16:18:43 INFO    clip 2: LVNDMARK | Escape from Tarkov | S2 Mods | 10980 views | 44s -> slot 15:30, case 053
+16:18:44 INFO      downloaded 43.6s 1920x1080 audio=True
+16:18:53 INFO      transcript: 89 words
+16:19:53 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:20:53 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:21:53 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+16:22:53 WARNING gemini copy: gemini-flash-latest ReadTimeout
+16:22:53 WARNING gemini copy: gemini-2.5-flash HTTP 404
+16:22:53 INFO    gemini copy: retrying in 20s
+16:24:13 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:24:39 INFO    gemini copy: ok (gemini-3.7-flash)
+16:26:09 INFO    judge: case 053 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 90s)
+16:26:09 INFO      wrote 2026-12-27_1530_lvndmark.mp4 (70.1s, 35 caption lines)
+16:26:09 INFO    clip 3: Jinnytty | Just Chatting | Above the clouds | 9411 views | 30s -> slot 20:30, case 054
+16:26:10 INFO      downloaded 30.0s 1920x1080 audio=True
+16:26:14 INFO      transcript: 28 words
+16:27:14 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+16:28:14 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+16:28:34 INFO    gemini copy: ok (gemini-3.6-flash)
+16:29:52 INFO    judge: case 054 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 78s)
+16:29:52 INFO      wrote 2026-12-27_2030_jinnytty.mp4 (53.9s, 13 caption lines)
+16:29:52 INFO    made 3/3 new clip(s)
+16:29:52 INFO    schedule.json: [('12:30', '2026-12-27_1230_quin69.mp4'), ('15:30', '2026-12-27_1530_lvndmark.mp4'), ('20:30', '2026-12-27_2030_jinnytty.mp4')]
