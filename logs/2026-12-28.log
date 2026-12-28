@@ -1,0 +1,30 @@
+20:05:47 INFO    === TwitchClipper run 2026-12-28 (UK time 20:05) ===
+20:05:47 INFO    twitch: app token ok
+20:05:47 INFO    twitch: 60 live en streams to scan
+20:05:53 INFO    twitch: 14 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 258, 'used': 2, 'views': 674, 'game': 0, 'title': 0})
+20:05:53 INFO    clip 1: Quin69 | Path of Exile 2 | Dr.doom | 19991 views | 24s -> slot 12:30, case 055
+20:05:54 INFO      downloaded 24.6s 1920x1080 audio=True
+20:05:56 INFO    whisper: loaded small in 1s
+20:05:57 INFO      transcript: 6 words
+20:06:00 WARNING gemini copy: gemini-3.8-flash HTTP 503
+20:07:00 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+20:07:42 INFO    gemini copy: ok (gemini-3.6-flash)
+20:08:42 INFO    judge: case 055 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 60s)
+20:08:42 INFO      wrote 2026-12-28_1230_quin69.mp4 (54.9s, 2 caption lines)
+20:08:42 INFO    clip 2: fubgun | Path of Exile 2 | 2.37 temporalis 1st try | 16374 views | 24s -> slot 15:30, case 056
+20:08:43 INFO      downloaded 24.4s 1920x1080 audio=True
+20:08:45 INFO      transcript: 22 words
+20:09:45 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+20:10:45 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+20:11:45 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+20:12:34 INFO    gemini copy: ok (gemini-flash-latest)
+20:13:33 INFO    judge: case 056 GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 59s)
+20:13:33 INFO      wrote 2026-12-28_1530_fubgun.mp4 (51.7s, 9 caption lines)
+20:13:33 INFO    clip 3: Jynxzi | Chess | hikaru blundermura | 11773 views | 35s -> slot 20:30, case 057
+20:13:34 INFO      downloaded 34.9s 1920x1080 audio=True
+20:13:37 INFO      transcript: 69 words
+20:13:52 INFO    gemini copy: ok (gemini-3.8-flash)
+20:14:54 INFO    judge: case 057 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 62s)
+20:14:54 INFO      wrote 2026-12-28_2030_jynxzi.mp4 (61.6s, 24 caption lines)
+20:14:54 INFO    made 3/3 new clip(s)
+20:14:54 INFO    schedule.json: [('12:30', '2026-12-28_1230_quin69.mp4'), ('15:30', '2026-12-28_1530_fubgun.mp4'), ('20:30', '2026-12-28_2030_jynxzi.mp4')]
