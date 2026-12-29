@@ -1,0 +1,37 @@
+17:20:38 INFO    === TwitchClipper run 2026-12-29 (UK time 17:20) ===
+17:20:38 INFO    twitch: app token ok
+17:20:38 INFO    twitch: 60 live en streams to scan
+17:20:43 INFO    twitch: 12 candidate clips (skipped {'labels': 2, 'lang': 0, 'dur': 209, 'used': 3, 'views': 662, 'game': 0, 'title': 0})
+17:20:43 INFO    clip 1: Pestily | Escape from Tarkov | Season 2 modifiers | 4901 views | 46s -> slot 12:30, case 058
+17:20:45 INFO      downloaded 45.8s 1920x1080 audio=True
+17:20:46 INFO    whisper: loaded small in 1s
+17:20:49 INFO      transcript: 30 words
+17:20:55 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:21:03 WARNING gemini copy: gemini-3.7-flash HTTP 503
+17:21:50 INFO    gemini copy: ok (gemini-3.6-flash)
+17:23:19 INFO    judge: case 058 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 89s)
+17:23:19 INFO      wrote 2026-12-29_1230_pestily.mp4 (70.6s, 12 caption lines)
+17:23:19 INFO    clip 2: Elajjaz | Special Events | TVMogged | 3665 views | 10s -> slot 15:30, case 059
+17:23:20 INFO      downloaded 10.0s 1920x1080 audio=True
+17:23:22 INFO      transcript: 20 words
+17:23:32 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:24:32 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+17:24:58 INFO    gemini copy: ok (gemini-3.6-flash)
+17:25:50 INFO    judge: case 059 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 52s)
+17:25:50 INFO      wrote 2026-12-29_1530_elajjaz.mp4 (39.4s, 7 caption lines)
+17:25:50 INFO    clip 3: stableronaldo | Just Chatting | its over gg | 3590 views | 18s -> slot 20:30, case 060
+17:25:50 INFO      downloaded 17.9s 1920x1080 audio=True
+17:25:52 INFO      transcript: 27 words
+17:25:54 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:25:59 WARNING gemini copy: gemini-3.7-flash HTTP 503
+17:26:59 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+17:27:03 WARNING gemini copy: gemini-flash-latest HTTP 503
+17:27:03 WARNING gemini copy: gemini-2.5-flash HTTP 404
+17:27:03 INFO    gemini copy: retrying in 20s
+17:27:36 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:27:44 WARNING gemini copy: gemini-3.7-flash HTTP 503
+17:28:19 INFO    gemini copy: ok (gemini-3.6-flash)
+17:29:47 INFO    judge: case 060 GUILTY 6/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 88s)
+17:29:47 INFO      wrote 2026-12-29_2030_stableronaldo.mp4 (44.2s, 11 caption lines)
+17:29:47 INFO    made 3/3 new clip(s)
+17:29:47 INFO    schedule.json: [('12:30', '2026-12-29_1230_pestily.mp4'), ('15:30', '2026-12-29_1530_elajjaz.mp4'), ('20:30', '2026-12-29_2030_stableronaldo.mp4')]
