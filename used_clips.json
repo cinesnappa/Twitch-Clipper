@@ -1,5 +1,5 @@
 {
- "next_case": 61,
+ "next_case": 64,
  "clips": {
   "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
    "date": "2026-12-06",
@@ -364,6 +364,24 @@
    "login": "stableronaldo",
    "file": "2026-12-29_2030_stableronaldo.mp4",
    "case": 60
+  },
+  "SmallCoyPelicanFrankerZ-Rz6uYa5Hlh_3J6Eu": {
+   "date": "2026-12-30",
+   "login": "stableronaldo",
+   "file": "2026-12-30_1230_stableronaldo.mp4",
+   "case": 61
+  },
+  "AbstemiousRelatedMochaCurseLit-MN1vWF3Luf-Tk8gO": {
+   "date": "2026-12-30",
+   "login": "nadeshot",
+   "file": "2026-12-30_1530_nadeshot.mp4",
+   "case": 62
+  },
+  "PrettiestSincereBunnyTwitchRaid-qsqXBcZMnzu25v0y": {
+   "date": "2026-12-30",
+   "login": "mooda",
+   "file": "2026-12-30_2030_mooda.mp4",
+   "case": 63
   }
  }
 }
