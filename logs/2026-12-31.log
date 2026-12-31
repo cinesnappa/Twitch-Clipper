@@ -1,0 +1,41 @@
+17:22:26 INFO    === TwitchClipper run 2026-12-31 (UK time 17:22) ===
+17:22:26 INFO    twitch: app token ok
+17:22:26 INFO    twitch: 60 live en streams to scan
+17:22:37 INFO    twitch: 15 candidate clips (skipped {'labels': 4, 'lang': 0, 'dur': 223, 'used': 2, 'views': 597, 'game': 0, 'title': 0})
+17:22:37 INFO    clip 1: stableronaldo | Just Chatting | ayo | 21056 views | 15s -> slot 12:30, case 064
+17:22:38 INFO      downloaded 15.2s 1920x1080 audio=True
+17:22:40 INFO    whisper: loaded small in 1s
+17:22:43 INFO      transcript: 12 words
+17:23:42 INFO    gemini copy: ok (gemini-3.8-flash)
+17:23:42 WARNING   skipped: Gemini flagged unsafe: Contains sexually explicit lyrics.
+17:23:42 INFO    clip 2: JokerdTV | World of Warcraft | Kungen Lmgd1 Jokerd | 3382 views | 15s -> slot 12:30, case 064
+17:23:44 INFO      downloaded 15.3s 1920x1080 audio=True
+17:23:48 INFO      transcript: 39 words
+17:24:48 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+17:24:59 WARNING gemini copy: gemini-3.7-flash HTTP 503
+17:25:22 INFO    gemini copy: ok (gemini-3.6-flash)
+17:26:21 INFO    judge: case 064 GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 59s)
+17:26:21 INFO      wrote 2026-12-31_1230_jokerdtv.mp4 (40.0s, 13 caption lines)
+17:26:21 INFO    clip 3: singsing | Path of Exile 2 | RIP HC | 2661 views | 30s -> slot 15:30, case 065
+17:26:22 INFO      downloaded 30.0s 1920x1080 audio=True
+17:26:25 INFO      transcript: 15 words
+17:26:45 WARNING gemini copy: gemini-3.8-flash HTTP 503
+17:27:45 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+17:27:49 WARNING gemini copy: gemini-3.6-flash HTTP 503
+17:28:49 WARNING gemini copy: gemini-flash-latest ReadTimeout
+17:28:49 WARNING gemini copy: gemini-2.5-flash HTTP 404
+17:28:49 INFO    gemini copy: retrying in 20s
+17:30:09 WARNING gemini copy: gemini-3.8-flash ReadTimeout
+17:31:09 WARNING gemini copy: gemini-3.7-flash ReadTimeout
+17:32:09 WARNING gemini copy: gemini-3.6-flash ReadTimeout
+17:32:22 INFO    gemini copy: ok (gemini-flash-latest)
+17:33:39 INFO    judge: case 065 GUILTY 8/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 77s)
+17:33:39 INFO      wrote 2026-12-31_1530_singsing.mp4 (52.5s, 7 caption lines)
+17:33:39 INFO    clip 4: Northernlion | Slay the Spire II | evil poop genius | 2638 views | 47s -> slot 20:30, case 066
+17:33:40 INFO      downloaded 47.4s 1920x1080 audio=True
+17:33:50 INFO      transcript: 124 words
+17:33:54 INFO    gemini copy: ok (gemini-3.8-flash)
+17:35:32 INFO    judge: case 066 NOT GUILTY 7/10 (gemini script, voiced: gemini gemini-2.5-flash-preview-tts Charon, 98s)
+17:35:32 INFO      wrote 2026-12-31_2030_northernlion.mp4 (71.3s, 44 caption lines)
+17:35:32 INFO    made 3/3 new clip(s)
+17:35:32 INFO    schedule.json: [('12:30', '2026-12-31_1230_jokerdtv.mp4'), ('15:30', '2026-12-31_1530_singsing.mp4'), ('20:30', '2026-12-31_2030_northernlion.mp4')]

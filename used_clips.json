@@ -1,5 +1,5 @@
 {
- "next_case": 64,
+ "next_case": 67,
  "clips": {
   "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
    "date": "2026-12-06",
@@ -382,6 +382,28 @@
    "login": "mooda",
    "file": "2026-12-30_2030_mooda.mp4",
    "case": 63
+  },
+  "CoyHonorableSmoothiePeteZarollTie-McIc2Wul3as5CLs_": {
+   "date": "2026-12-31",
+   "skipped": "Gemini flagged unsafe: Contains sexually explicit lyrics."
+  },
+  "SolidSneakyPeppermintPogChamp--We28oFXZOFky5Wp": {
+   "date": "2026-12-31",
+   "login": "jokerdtv",
+   "file": "2026-12-31_1230_jokerdtv.mp4",
+   "case": 64
+  },
+  "OilyEnjoyablePorpoiseFunRun-REuqdQPV9HvS6a8o": {
+   "date": "2026-12-31",
+   "login": "singsing",
+   "file": "2026-12-31_1530_singsing.mp4",
+   "case": 65
+  },
+  "WimpyDoubtfulDugongKeepo-pF9gazD_pNy_zkHD": {
+   "date": "2026-12-31",
+   "login": "northernlion",
+   "file": "2026-12-31_2030_northernlion.mp4",
+   "case": 66
   }
  }
 }
