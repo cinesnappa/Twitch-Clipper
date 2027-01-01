@@ -1,5 +1,5 @@
 {
- "next_case": 67,
+ "next_case": 70,
  "clips": {
   "AssiduousAnimatedScallionEagleEye-IMtWPG4T3nSF__SR": {
    "date": "2026-12-06",
@@ -404,6 +404,24 @@
    "login": "northernlion",
    "file": "2026-12-31_2030_northernlion.mp4",
    "case": 66
+  },
+  "CrunchyTrappedDumplingsNinjaGrumpy-JHj_pbR8Kvy6qfbB": {
+   "date": "2027-01-01",
+   "login": "maya",
+   "file": "2027-01-01_1230_maya.mp4",
+   "case": 67
+  },
+  "ImpossibleBusySproutRlyTho-nQTZFthMJXscyRa_": {
+   "date": "2027-01-01",
+   "login": "hutchmf",
+   "file": "2027-01-01_1530_hutchmf.mp4",
+   "case": 68
+  },
+  "SuspiciousHungrySwallowRalpherZ-15g3rEMWu6-F99Jj": {
+   "date": "2027-01-01",
+   "login": "shxtou",
+   "file": "2027-01-01_2030_shxtou.mp4",
+   "case": 69
   }
  }
 }
